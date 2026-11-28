@@ -27,7 +27,7 @@ end
 function emptyBar:FullUpdate(frame)
 	local tags = LunaUF.db.profile.units[frame.unitGroup].tags.bartags.emptyBar
 	for align,fontstring in pairs(frame.fontstrings["emptyBar"]) do
-		fontstring:SetFont("Interface\\AddOns\\LunaUnitFrames\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", tags.size)
+		fontstring:SetFont("Interface\\AddOns\\LunaUnitFramesOC\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", tags.size)
 		fontstring:ClearAllPoints()
 		fontstring:SetHeight(frame.emptyBar:GetHeight())
 		if align == "left" then

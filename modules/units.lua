@@ -923,7 +923,7 @@ function Units:SetupFrameModules(frame)
 		if config.enabled and config[key] and config[key].enabled then
 			module:OnEnable(frame)
 			if LunaUF.modules[key].SetBarTexture then
-				LunaUF.modules[key]:SetBarTexture(frame,"Interface\\AddOns\\LunaUnitFrames\\media\\textures\\bar\\"..LunaUF.db.profile.texture)
+				LunaUF.modules[key]:SetBarTexture(frame,"Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\bar\\"..LunaUF.db.profile.texture)
 			end
 		else
 			module:OnDisable(frame)

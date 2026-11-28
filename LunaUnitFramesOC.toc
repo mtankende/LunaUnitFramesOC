@@ -1,7 +1,7 @@
 ## Interface: 11200
-## Title: Luna Unit Frames
-## Title-zhCN: LunaUF |cffffffff露娜框架|r |cff7fff7f-Ace2-|r
-## Title-deDE: Luna Unit Frames
+## Title: LunaUnitFramesOC
+## Title-zhCN: LunaUnitFramesOC |cffffffff露娜框架|r |cff7fff7f-Ace2-|r
+## Title-deDE: LunaUnitFramesOC
 ## Notes: Lightweight Unit Frames in a modern look.
 ## Notes-ruRU: Легкие панели в современном стиле.
 ## Notes-zhCN: 轻量级的现代风框架
@@ -45,7 +45,7 @@ libs\HealComm-1.0\HealComm-1.0.lua
 libs\DruidManaLib-1.0\DruidManaLib-1.0.lua
 libs\CastLib-1.0\CastLib-1.0.lua
 
-LunaUnitFrames.lua
+LunaUnitFramesOC.lua
 
 locales\enUS.lua
 locales\zhCN.lua

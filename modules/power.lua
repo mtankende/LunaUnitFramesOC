@@ -288,7 +288,7 @@ function Power:FullUpdate(frame)
 	end
 	frame.powerBar:SetReverse(LunaUF.db.profile.units[frame.unitGroup].powerBar.reverse)
 	for align,fontstring in pairs(frame.fontstrings["powerBar"]) do
-		fontstring:SetFont("Interface\\AddOns\\LunaUnitFrames\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", tags.size)
+		fontstring:SetFont("Interface\\AddOns\\LunaUnitFramesOC\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", tags.size)
 		fontstring:ClearAllPoints()
 		fontstring:SetHeight(frame.powerBar:GetHeight())
 		if align == "left" then

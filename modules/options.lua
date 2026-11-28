@@ -982,7 +982,7 @@ function LunaUF:CreateOptionsMenu()
 	LunaOptionsFrame.name:SetShadowColor(0, 0, 0)
 	LunaOptionsFrame.name:SetShadowOffset(0.8, -0.8)
 	LunaOptionsFrame.name:SetTextColor(1,1,1)
-	LunaOptionsFrame.name:SetText("LUNA UNIT FRAMES")
+	LunaOptionsFrame.name:SetText("LunaUnitFramesOC")
 
 	LunaOptionsFrame.version = LunaOptionsFrame:CreateFontString(nil, "OVERLAY", "NumberFontNormal")
 	LunaOptionsFrame.version:SetPoint("BOTTOMLEFT", LunaOptionsFrame.name, "BOTTOMRIGHT", 10, 5)

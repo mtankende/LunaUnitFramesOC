@@ -36,7 +36,7 @@ end
 
 function Combat:FullUpdate(frame)
 	local config = LunaUF.db.profile.units[frame.unitGroup].combatText
-	frame.combatText.feedbackText:SetFont("Interface\\AddOns\\LunaUnitFrames\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", 11, "OUTLINE")
+	frame.combatText.feedbackText:SetFont("Interface\\AddOns\\LunaUnitFramesOC\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", 11, "OUTLINE")
 	frame.combatText:ClearAllPoints()
 	frame.combatText:SetScale(config.size)
 	frame.combatText:SetPoint("CENTER", frame, "CENTER", config.xoffset/config.size, config.yoffset/config.size)

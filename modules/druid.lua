@@ -85,7 +85,7 @@ function Druid:FullUpdate(frame)
 		frame.druidBar:SetOrientation("HORIZONTAL")
 	end
 	for align,fontstring in pairs(frame.fontstrings.druidBar) do
-		fontstring:SetFont("Interface\\AddOns\\LunaUnitFrames\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", tags.size)
+		fontstring:SetFont("Interface\\AddOns\\LunaUnitFramesOC\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", tags.size)
 		fontstring:ClearAllPoints()
 		fontstring:SetHeight(frame.druidBar:GetHeight())
 		if align == "left" then

@@ -843,8 +843,8 @@ end
 
 function Cast:FullUpdate(frame)
 	local unitname = UnitName(frame.unit)
-	frame.castBar.Text:SetFont("Interface\\AddOns\\LunaUnitFrames\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", LunaUF.db.profile.units[frame.unitGroup].tags.bartags["castBar"].size)
-	frame.castBar.Time:SetFont("Interface\\AddOns\\LunaUnitFrames\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", LunaUF.db.profile.units[frame.unitGroup].tags.bartags["castBar"].size)
+	frame.castBar.Text:SetFont("Interface\\AddOns\\LunaUnitFramesOC\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", LunaUF.db.profile.units[frame.unitGroup].tags.bartags["castBar"].size)
+	frame.castBar.Time:SetFont("Interface\\AddOns\\LunaUnitFramesOC\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", LunaUF.db.profile.units[frame.unitGroup].tags.bartags["castBar"].size)
 	if LunaUF.db.profile.units[frame.unitGroup].castBar.vertical then
 		frame.castBar.bar:SetOrientation("VERTICAL")
 	else
