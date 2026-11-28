@@ -7,11 +7,11 @@ local Indicators = {
 		["masterLoot"] = {"Interface\\GroupFrame\\UI-Group-MasterLooter", "PARTY_LOOT_METHOD_CHANGED"},
 		["raidTarget"] = {"Interface\\TargetingFrame\\UI-RaidTargetingIcons", "RAID_TARGET_UPDATE"},
 		["happiness"] = {"Interface\\PetPaperDollFrame\\UI-PetHappiness", "UNIT_HAPPINESS"},
-		["ready"] = {"Interface\\AddOns\\LunaUnitFrames\\media\\textures\\ReadyCheck-Waiting"},
+		["ready"] = {"Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\ReadyCheck-Waiting"},
 		["class"] = {"Interface\\Glues\\CharacterCreate\\UI-CharacterCreate-Classes"},
-		["rezz"] = {"Interface\\AddOns\\LunaUnitFrames\\media\\textures\\Raid-Icon-Rez"},
+		["rezz"] = {"Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\Raid-Icon-Rez"},
 		["pvprank"] = {"Interface\\PvPRankBadges\\PvPRank01", "PLAYER_PVP_RANK_CHANGED"},
-		["elite"] = {"Interface\\AddOns\\LunaUnitFrames\\media\\textures\\UI-DialogBox-Gold-Dragon"},
+		["elite"] = {"Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\UI-DialogBox-Gold-Dragon"},
 	},
 }
 LunaUF:RegisterModule(Indicators, "indicators", LunaUF.L["Indicators"])
@@ -136,9 +136,9 @@ local function UpdateKOS(enabled, indicator, unit, unitGroup)
 		end
 		local texture
 		if classification == "elite" or classification == "rareelite" or classification == "worldboss" or not LunaUF.db.profile.locked then
-			texture = "Interface\\AddOns\\LunaUnitFrames\\media\\textures\\UI-DialogBox-Gold-Dragon"
+			texture = "Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\UI-DialogBox-Gold-Dragon"
 		elseif classification == "rare" then
-			texture = "Interface\\AddOns\\LunaUnitFrames\\media\\textures\\UI-DialogBox-Silver-Dragon"
+			texture = "Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\UI-DialogBox-Silver-Dragon"
 		else
 			texture = nil
 		end
@@ -163,9 +163,9 @@ local function UpdateElite(enabled, indicator, unit, unitGroup)
 		local classification = UnitClassification(unit)
 		local texture
 		if classification == "elite" or classification == "rareelite" or classification == "worldboss" or not LunaUF.db.profile.locked then
-			texture = "Interface\\AddOns\\LunaUnitFrames\\media\\textures\\UI-DialogBox-Gold-Dragon"
+			texture = "Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\UI-DialogBox-Gold-Dragon"
 		elseif classification == "rare" then
-			texture = "Interface\\AddOns\\LunaUnitFrames\\media\\textures\\UI-DialogBox-Silver-Dragon"
+			texture = "Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\UI-DialogBox-Silver-Dragon"
 		else
 			texture = nil
 		end
@@ -230,19 +230,19 @@ local function UpdateReady(enabled, indicator, unit)
 		elseif not afterreadycheck then
 			v = readycheck[v]
 			if v == 2 then
-				indicator:SetTexture("Interface\\AddOns\\LunaUnitFrames\\media\\textures\\ReadyCheck-NotReady")
+				indicator:SetTexture("Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\ReadyCheck-NotReady")
 			elseif v == 1 then
-				indicator:SetTexture("Interface\\AddOns\\LunaUnitFrames\\media\\textures\\ReadyCheck-Ready")
+				indicator:SetTexture("Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\ReadyCheck-Ready")
 			else
-				indicator:SetTexture("Interface\\AddOns\\LunaUnitFrames\\media\\textures\\ReadyCheck-Waiting")
+				indicator:SetTexture("Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\ReadyCheck-Waiting")
 			end
 			indicator:Show()
 		else
 			v = readycheck[v]
 			if v == 2 then
-				indicator:SetTexture("Interface\\AddOns\\LunaUnitFrames\\media\\textures\\ReadyCheck-NotReady")
+				indicator:SetTexture("Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\ReadyCheck-NotReady")
 			else
-				indicator:SetTexture("Interface\\AddOns\\LunaUnitFrames\\media\\textures\\ReadyCheck-Ready")
+				indicator:SetTexture("Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\ReadyCheck-Ready")
 			end
 			indicator:Show()
 		end

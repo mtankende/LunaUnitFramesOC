@@ -363,14 +363,14 @@ end
 --------------------------------------------------------------------------------------------
 
 -- Localization Stuff ----------------------------------------------------------------------
-LunaUF.L = AceLibrary("AceLocale-2.2"):new("LunaUnitFrames")
+LunaUF.L = AceLibrary("AceLocale-2.2"):new("LunaUnitFramesOC")
 local L = LunaUF.L
 --------------------------------------------------------------------------------------------
 
 -- FUBAR Stuff -----------------------------------------------------------------------------
-LunaUF.name = "LunaUnitFrames"
+LunaUF.name = "LunaUnitFramesOC"
 LunaUF.hasNoColor = true
-LunaUF.hasIcon = "Interface\\AddOns\\LunaUnitFrames\\media\\textures\\icon"
+LunaUF.hasIcon = "Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\icon"
 LunaUF.defaultMinimapPosition = 180
 LunaUF.cannotDetachTooltip = true
 LunaUF.hideWithoutStandby = true
@@ -403,7 +403,7 @@ LunaUF.constants = {
 		tileSize = 16,
 		insets = {left = -1.5, right = -1.5, top = -1.5, bottom = -1.5},
 	},
-	icon = "Interface\\AddOns\\LunaUnitFrames\\media\\textures\\icon",
+	icon = "Interface\\AddOns\\LunaUnitFramesOC\\media\\textures\\icon",
 	AnchorPoint = {
 	["UP"] = "BOTTOM",
 	["DOWN"] = "TOP",
@@ -570,7 +570,7 @@ end
 
 --System Message Output --------------------------------------------------------------------
 function LunaUF:SystemMessage(msg)
-	DEFAULT_CHAT_FRAME:AddMessage("|cFF2150C2LunaUnitFrames|cFFFFFFFF: "..msg)
+	DEFAULT_CHAT_FRAME:AddMessage("|cFF2150C2LunaUnitFramesOC|cFFFFFFFF: "..msg)
 end
 --------------------------------------------------------------------------------------------
 

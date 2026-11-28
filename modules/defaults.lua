@@ -1,6 +1,6 @@
 local L = LunaUF.L
 
-LunaUF.defaultFont = "Interface\\AddOns\\LunaUnitFrames\\media\\fonts\\"..L["DEFAULT_FONT"]..".ttf"
+LunaUF.defaultFont = "Interface\\AddOns\\LunaUnitFramesOC\\media\\fonts\\"..L["DEFAULT_FONT"]..".ttf"
 
 StaticPopupDialogs["RESET_LUNA_PROFILE"] = {
 	text = L["Do you really want to reset to default for your current profile?"],

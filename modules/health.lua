@@ -331,7 +331,7 @@ function Health:FullUpdate(frame)
 	frame.healthBar:SetReverse(LunaUF.db.profile.units[frame.unitGroup].healthBar.reverse)
 	frame.healthBar.hasPercent = LunaUF.db.profile.units[frame.unitGroup].healthBar.classGradient
 	for align,fontstring in pairs(frame.fontstrings["healthBar"]) do
-		fontstring:SetFont("Interface\\AddOns\\LunaUnitFrames\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", tags.size)
+		fontstring:SetFont("Interface\\AddOns\\LunaUnitFramesOC\\media\\fonts\\"..LunaUF.db.profile.font..".ttf", tags.size)
 		fontstring:ClearAllPoints()
 		fontstring:SetHeight(frame.healthBar:GetHeight())
 		if align == "left" then
