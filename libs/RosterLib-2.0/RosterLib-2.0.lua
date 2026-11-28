@@ -11,7 +11,7 @@ Dependencies: AceLibrary, AceOO-2.0, AceEvent-2.0
 ]]
 
 local MAJOR_VERSION = "RosterLib-2.0"
-local MINOR_VERSION = "$Revision: 17214 $"
+local MINOR_VERSION = "$Revision: 17215 $"
 
 if not AceLibrary then error(vmajor .. " requires AceLibrary.") end
 if not AceLibrary:IsNewVersion(MAJOR_VERSION, MINOR_VERSION) then return end
@@ -343,6 +343,11 @@ end
 ------------------------------------------------
 
 function RosterLib:GetUnitIDFromName(name)
+	-- Prevent string.lower error when HealComm-1.0 or callers pass nil
+	if type(name) ~= "string" or name == "" then
+		return nil
+	end
+
 	local key = string.lower(name)
 	if roster[key] then
 		return roster[key].unitid
